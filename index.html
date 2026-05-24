@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bakes & Beyond — Freshly Baked. Made with Love.</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Preloader -->
+<div id="preloader">
+  <div class="preloader-logo">Bakes & Beyond</div>
+  <div class="preloader-dots">
+    <span></span><span></span><span></span>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav id="navbar">
+  <div class="nav-logo">B & B</div>
+  <ul class="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#cta-section" class="nav-cta">Order Now</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <span class="close-btn" id="closeMenu">&times;</span>
+  <a href="#hero" onclick="closeMobileMenu()">Home</a>
+  <a href="#menu" onclick="closeMobileMenu()">Menu</a>
+  <a href="#about" onclick="closeMobileMenu()">About</a>
+  <a href="#how" onclick="closeMobileMenu()">How It Works</a>
+  <a href="#cta-section" onclick="closeMobileMenu()">Order Now</a>
+  <a href="#gallery" onclick="closeMobileMenu()">Gallery</a>
+</div>
+
+<!-- ==================== HERO ==================== -->
+<section id="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <img src="logo.jpeg" alt="Bakes & Beyond Logo" class="hero-logo">
+    <div class="hero-eyebrow">✦ Small Batch · Made Fresh · With Love</div>
+    <h1 class="hero-title">Bakes &<br><em>Beyond</em></h1>
+    <p class="hero-tagline">Freshly baked. Made with love.</p>
+    <div class="hero-cta-group">
+      <a href="https://forms.gle/HMqY5C1rYLuL2qiv6" target="_blank" class="btn-primary">
+        <i class="fas fa-clipboard-list"></i> Pre-Order Now
+      </a>
+      <a href="#menu" class="btn-secondary">
+        <i class="fas fa-utensils"></i> Explore Menu
+      </a>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <div class="scroll-line"></div>
+    Scroll
+  </div>
+</section>
+
+<!-- ==================== ABOUT ==================== -->
+<section id="about">
+  <div class="about-inner">
+    <div class="about-img-wrap reveal-left">
+      <img src="https://images.pexels.com/photos/5446791/pexels-photo-5446791.jpeg" alt="Home baker at work">
+      <div class="about-badge">
+        <div class="about-badge-icon">🍪</div>
+        <div>
+          <p>Baked Fresh Daily</p>
+          <span>Zero preservatives, all love</span>
+        </div>
+      </div>
+    </div>
+    <div class="about-text reveal-right">
+      <div class="section-tag">Our Story</div>
+      <h2 class="section-title">Baked with <em>heart</em>,<br>served with joy</h2>
+      <p>What started as a weekend ritual — flour dusting the kitchen counter, warm aromas filling every room — became something we had to share. Bakes & Beyond was born from the belief that the best things in life are homemade.</p>
+      <p>Every cookie, every loaf, every brownie is crafted in small batches with handpicked ingredients. No shortcuts. No preservatives. Just real food that tastes like home.</p>
+      <div class="about-pills">
+        <span class="pill">🌿 No Preservatives</span>
+        <span class="pill">🏠 Home Kitchen</span>
+        <span class="pill">🧁 Small Batches</span>
+        <span class="pill">❤️ Made to Order</span>
+        <span class="pill">🌾 Fresh Ingredients</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== MENU ==================== -->
+<section id="menu">
+  <div class="menu-header reveal">
+    <div class="section-tag">Our Signatures</div>
+    <h2 class="section-title">The <em>Menu</em></h2>
+    <p class="section-sub">Every item made fresh, made to order — because you deserve nothing less.</p>
+  </div>
+  <div class="menu-grid">
+    <!-- Card 1 -->
+    <div class="menu-card reveal" style="transition-delay:0.1s">
+      <div class="menu-card-img">
+        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600&q=80" alt="Chocolate Chip Cookies">
+        <div class="menu-card-badge">Bestseller</div>
+      </div>
+      <div class="menu-card-body">
+        <h3>Chocolate Chip Cookies</h3>
+        <p>Golden-edged, gooey-centered perfection. Packed with premium Callebaut chocolate chips and baked until just right.</p>
+        <div class="menu-card-footer">
+          <div class="menu-price">₹100 <span>/2 cookie</span></div>
+        </div>
+      </div>
+      <div class="menu-glow"></div>
+    </div>
+    <!-- Card 2 -->
+    <div class="menu-card reveal" style="transition-delay:0.25s">
+      <div class="menu-card-img">
+        <img src="https://images.pexels.com/photos/37022335/pexels-photo-37022335.jpeg" alt="Banana Bread">
+        <div class="menu-card-badge" style="background:var(--gold)">Fan Fave</div>
+      </div>
+      <div class="menu-card-body">
+        <h3>Banana Bread</h3>
+        <p>Moist, tender, and warmly spiced. Made from overripe bananas for that deep natural sweetness — comfort in every slice.</p>
+        <div class="menu-card-footer">
+          <div class="menu-price">₹250 <span>/ loaf</span></div>
+        </div>
+      </div>
+      <div class="menu-glow"></div>
+    </div>
+    <!-- Card 3 -->
+    <div class="menu-card reveal" style="transition-delay:0.4s">
+      <div class="menu-card-img">
+        <img src="https://www.abakingjourney.com/wp-content/uploads/2021/12/Sables-Bretons-Feature.jpg" alt="Salted Butter Cookies">
+        <div class="menu-card-badge" style="background:var(--muted-pink)">New</div>
+      </div>
+      <div class="menu-card-body">
+        <h3>Salted Butter Cookies</h3>
+        <p>Crisp, buttery, delicately salted. Golden on the edges, tender at the center. These biscuits are simple, comforting, and irresistibly satisfying.</p>
+        <div class="menu-card-footer">
+          <div class="menu-price">₹150 <span>/ box of 6</span></div>
+        </div>
+      </div>
+      <div class="menu-glow"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== WHY US ==================== -->
+<section id="why">
+  <div class="why-header reveal">
+    <div class="section-tag">Why We're Different</div>
+    <h2 class="section-title" style="color:var(--warm-white)">The Bakes & Beyond <em style="color:var(--soft-pink)">Promise</em></h2>
+  </div>
+  <div class="why-grid">
+    <div class="why-card reveal" style="transition-delay:0.1s">
+      <div class="why-icon">🍞</div>
+      <h3>Freshly Baked</h3>
+      <p>Every order is baked fresh on the day of delivery — never sitting on a shelf.</p>
+    </div>
+    <div class="why-card reveal" style="transition-delay:0.2s">
+      <div class="why-icon">🌱</div>
+      <h3>No Preservatives</h3>
+      <p>Clean ingredients only. What you taste is real — no chemicals, no additives.</p>
+    </div>
+    <div class="why-card reveal" style="transition-delay:0.3s">
+      <div class="why-icon">✨</div>
+      <h3>Affordable Luxury</h3>
+      <p>Premium quality at honest prices. Indulgence shouldn't break the bank.</p>
+    </div>
+    <div class="why-card reveal" style="transition-delay:0.4s">
+      <div class="why-icon">📦</div>
+      <h3>Made to Order</h3>
+      <p>Customise quantities, flavours, and packaging for gifts or special occasions.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== HOW IT WORKS ==================== -->
+<section id="how">
+  <div class="how-header reveal">
+    <div class="section-tag">The Process</div>
+    <h2 class="section-title">From Pre-order to <em>Freshly Baked</em></h2>
+    <p class="section-sub">Simple, seamless, and delicious — here's how it works.</p>
+  </div>
+  <div class="steps-container">
+    <div class="step reveal" style="transition-delay:0.1s">
+      <div class="step-num">01</div>
+      <h3>Place Your Order</h3>
+      <p>Submit your pre-order through our form and enjoy freshly baked treats made just for you.</p>
+    </div>
+    <div class="step reveal" style="transition-delay:0.25s">
+      <div class="step-num">02</div>
+      <h3>We Confirm & Bake</h3>
+      <p>We'll confirm your order and begin baking fresh</p>
+    </div>
+    <div class="step reveal" style="transition-delay:0.4s">
+      <div class="step-num">03</div>
+      <h3>Packaged with Care</h3>
+      <p>Every item is packed beautifully — perfect for gifting or just treating yourself.</p>
+    </div>
+    <div class="step reveal" style="transition-delay:0.55s">
+      <div class="step-num">04</div>
+      <h3>Delivered Fresh</h3>
+      <p>Pick up or get it delivered on the scheduled day. Enjoy every bite!</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TESTIMONIALS ==================== -->
+<section id="testimonials">
+  <div class="testi-header reveal">
+    <div class="section-tag">Love Notes</div>
+    <h2 class="section-title">What our <em>customers</em> say</h2>
+    <p class="section-sub" style="margin:14px auto 0">Real words from real people who've tasted the magic.</p>
+  </div>
+  <div class="testi-slider reveal" style="transition-delay:0.2s">
+    <div class="testi-track" id="testiTrack">
+      <!-- Slide 1 -->
+      <div class="testi-card">
+        <div class="testi-inner">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"I ordered the brownies for my sister's birthday and everyone went absolutely crazy over them. So fudgy, so rich — nothing like what you get at bakeries. This is home baking at its finest!"</p>
+          <img class="testi-avatar" src="https://i.pravatar.cc/100?img=47" alt="Ananya">
+          <p class="testi-name">Ananya R.</p>
+          <p class="testi-role">Chennai · Regular Customer</p>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="testi-card">
+        <div class="testi-inner">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"The banana bread is something else. Perfectly moist, beautifully spiced, and it made my entire house smell like a dream. I've ordered it three weeks in a row now — no plans to stop!"</p>
+          <img class="testi-avatar" src="https://i.pravatar.cc/100?img=32" alt="Meera">
+          <p class="testi-name">Meera K.</p>
+          <p class="testi-role">Bangalore · Food Blogger</p>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="testi-card">
+        <div class="testi-inner">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Ordered cookies as a gift box for my team and they were an absolute hit. The packaging was so pretty and the cookies were still fresh and crispy. Will definitely re-order for every occasion!"</p>
+          <img class="testi-avatar" src="https://i.pravatar.cc/100?img=65" alt="Sahil">
+          <p class="testi-name">Sahil M.</p>
+          <p class="testi-role">Mumbai · Corporate Client</p>
+        </div>
+      </div>
+    </div>
+    <div class="testi-controls">
+      <button class="testi-btn" id="testiPrev"><i class="fas fa-chevron-left"></i></button>
+      <div class="testi-dots" id="testiDots">
+        <div class="testi-dot active"></div>
+        <div class="testi-dot"></div>
+        <div class="testi-dot"></div>
+      </div>
+      <button class="testi-btn" id="testiNext"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CTA SECTION ==================== -->
+<section id="cta-section">
+  <div class="cta-inner reveal">
+    <div class="section-tag">Place Your Order</div>
+    <h2 class="section-title">Craving something</h2>
+    <p>Skip the supermarket. Get freshly baked goodness made just for you — delivered with warmth.</p>
+    <a href="https://forms.gle/HMqY5C1rYLuL2qiv6" target="_blank" class="btn-primary">
+      <i class="fas fa-clipboard-list"></i> Pre-Order Now
+    </a>
+  </div>
+</section>
+
+<!-- ==================== GALLERY ==================== -->
+<section id="gallery">
+  <div class="gallery-header reveal">
+    <div class="section-tag">Visual Bites</div>
+    <h2 class="section-title">Fresh from the <em>Oven</em></h2>
+  </div>
+  <div class="gallery-grid reveal" style="transition-delay:0.15s">
+    <div class="gallery-item">
+      <img src="101.jpeg" alt="Gallery Image 1">
+      <div class="gallery-overlay"><span>Image 1 ✦</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="102.jpeg" alt="Gallery Image 2">
+      <div class="gallery-overlay"><span>Image 2 ✦</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="103.jpeg" alt="Gallery Image 3">
+      <div class="gallery-overlay"><span>Image 3 ✦</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="104.jpeg" alt="Gallery Image 4">
+      <div class="gallery-overlay"><span>Image 4 ✦</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="105.jpeg" alt="Gallery Image 5">
+      <div class="gallery-overlay"><span>Image 5 ✦</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="106.jpeg" alt="Gallery Image 6">
+      <div class="gallery-overlay"><span>Image 6 ✦</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="107.jpeg" alt="Gallery Image 7">
+      <div class="gallery-overlay"><span>Image 7 ✦</span></div>
+    </div>
+  </div>
+  <p class="gallery-insta-note reveal" style="transition-delay:0.3s">
+    Follow us on Instagram <a href="#" target="_blank">@bakesandbeyond</a> for daily baking moments ✨
+  </p>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h2>Bakes & Beyond</h2>
+      <p>Home-baked with love. Small batches, fresh ingredients, zero preservatives — just pure, honest baking.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-pinterest-p"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Menu</h4>
+      <ul>
+        <li><a href="#menu">Chocolate Chip Cookies</a></li>
+        <li><a href="#menu">Banana Bread</a></li>
+        <li><a href="#menu">Salted Butter Cookies</a></li>
+        <li><a href="#">Seasonal Specials</a></li>
+        <li><a href="#">Gift Boxes</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <div class="footer-contact-item">
+        <i class="fab fa-whatsapp"></i>
+        <span>+91 99999 99999</span>
+      </div>
+      <div class="footer-contact-item">
+        <i class="fas fa-envelope"></i>
+        <span>hello@bakesandbeyond.in</span>
+      </div>
+      <div class="footer-contact-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <span>Chennai, Tamil Nadu, India</span>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Bakes & Beyond. All rights reserved.</p>
+    <p>Made with <span class="footer-heart">♥</span> & a lot of flour</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
